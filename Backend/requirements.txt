@@ -1,0 +1,33 @@
+# =========================
+# 🚀 Core Server
+# =========================
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv>=1.0
+
+# =========================
+# 🧩 AI & RAG Pipeline
+# =========================
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+sentence-transformers
+faiss-cpu
+unstructured
+
+# =========================
+# 🧠 Vision & Utilities
+# =========================
+httpx>=0.27
+Pillow>=10.0
+
+# =========================
+# 🔧 Optional / Legacy (only if used)
+# =========================
+# ollama
+# langchain-anthropic
+# python-magic-bin
+# google-generativeai
+# huggingface-hub>=0.25.2   # keep only if you use HF embeddings manually
