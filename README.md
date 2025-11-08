@@ -28,4 +28,3 @@ You can also upload a dog image for instant analysis using AI.
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/PratyushSharma03/PetSpace.git
-cd PetSpace
